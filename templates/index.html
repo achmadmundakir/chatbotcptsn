@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot MyHeadStyle</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Tambahkan Font Awesome untuk icon send -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Phone Frame Emulator -->
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>9:41</span>
+            <div class="status-icons">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-full"></i>
+            </div>
+        </div>
+
+        <div class="header">
+            <i class="fas fa-chevron-left back-btn"></i>
+            <h3>CHATBOT MyHeadStyle</h3>
+        </div>
+
+        <div class="user-config">
+            <input type="text" id="userId" placeholder="Input User ID Firestore" value="user_rena_01">
+        </div>
+
+        <div id="chat-window" class="chat-content">
+            <div class="msg ai">Halo! 👋 Saya bisa membantu merekomendasikan gaya rambut.</div>
+        </div>
+
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input type="text" id="userMsg" placeholder="Kirim pesan...">
+                <button onclick="sendChat()" id="sendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const chatWindow = document.getElementById('chat-window');
+
+        async function sendChat() {
+            const userId = document.getElementById('userId').value;
+            const message = document.getElementById('userMsg').value;
+
+            if (!message) return;
+
+            // Tampilkan pesan User
+            chatWindow.innerHTML += `<div class="msg user">${message}</div>`;
+            document.getElementById('userMsg').value = '';
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+
+            // Loading state
+            const loadingId = "load-" + Date.now();
+            chatWindow.innerHTML += `<div class="msg ai" id="${loadingId}">Sedang berpikir...</div>`;
+
+            try {
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ userId: userId, message: message })
+                });
+                const data = await response.json();
+                
+                document.getElementById(loadingId).remove();
+                
+                // Tampilkan jawaban AI
+                chatWindow.innerHTML += `<div class="msg ai">${data.reply} <br><br><b>(Wajah: ${data.face_shape})</b></div>`;
+            } catch (e) {
+                document.getElementById(loadingId).innerText = "Error: Gagal koneksi ke server.";
+            }
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        }
+
+        // Kirim pakai Enter
+        document.getElementById('userMsg').addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+                sendChat();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+[
+  [
+    {
+      "face_shape": "Oval",
+      "gender_data": {
+        "male": {
+          "styles": ["Pompadour", "Undercut", "Side Part", "Quiff", "Buzz Cut"],
+          "qa_examples": [
+            {
+              "q": "Gaya rambut apa yang paling cocok buat cowok wajah oval?",
+              "a": "Wajah oval adalah bentuk ideal. Kamu sangat cocok dengan gaya Pompadour untuk kesan klasik atau Undercut untuk tampilan modern."
+            },
+            {
+              "q": "Baju apa yang pas buat saya?",
+              "a": "Pilih kerah V-neck atau kemeja dengan kerah standar agar proporsi wajahmu tetap seimbang."
+            },
+            {
+              "q": "Kacamata model apa yang bagus?",
+              "a": "Kacamata model Aviator atau Wayfarer akan mempertegas fitur wajah ovalmu yang simetris."
+            }
+          ]
+        },
+        "female": {
+          "styles": ["Blunt Bob", "Long Waves", "Pixie Cut", "Curtain Bangs", "Layered Cut"],
+          "qa_examples": [
+            {
+              "q": "Rambut saya panjang, bagusnya diapain ya kalau wajah oval?",
+              "a": "Cobalah gaya Long Waves atau bergelombang. Ini akan memberikan tekstur tanpa menutupi bentuk wajah ovalmu yang cantik."
+            },
+            {
+              "q": "Saya mau potong pendek, bagus nggak?",
+              "a": "Sangat bagus! Pixie cut atau Blunt Bob akan menonjolkan tulang pipimu dengan sangat baik."
+            },
+            {
+              "q": "Kacamata buat cewek wajah oval apa ya?",
+              "a": "Model Cat-eye atau bingkai bulat besar (oversized) akan memberikan kesan chic dan elegan."
+            }
+          ]
+        }
+      },
+      "hijab_lifestyle": {
+        "hijab_style": "Sangat cocok menggunakan gaya 'Clean Look' atau lilitan pashmina yang pas di leher. Gaya Turban juga menonjolkan simetri wajah Anda.",
+        "accessories": "Gunakan bros dagu kecil atau pin mutiara di samping. Bisa menggunakan anting menjuntai di luar hijab untuk acara formal.",
+        "eyewear": "Pilih kacamata model Aviator atau Cat-eye. Wajah oval cocok dengan bingkai tipis maupun tebal.",
+        "outfit_match": "Kemeja kerah tegak (Mandarin) atau pita leher untuk mempermanis tampilan tanpa menumpuk dengan hijab.",
+        "qa_examples": [
+          {
+            "q": "Saya berhijab wajah oval, gaya apa yang paling simpel?",
+            "a": "Gaya pashmina lilit belakang (clean look) sangat cocok karena bentuk wajahmu sudah seimbang dan tidak perlu dikoreksi."
+          },
+          {
+            "q": "Aksesoris hijab apa yang pas buat muka oval?",
+            "a": "Bros kecil di samping telinga atau pin mutiara akan mempermanis wajah ovalmu tanpa terlihat berlebihan."
+          }
+        ]
+      },
+      "knowledge_base": "Wajah oval memiliki panjang wajah yang lebih besar dari lebar tulang pipi. Rahang lebih sempit dari dahi. Hampir semua gaya cocok karena proporsinya simetris."
+    },
+    {
+      "face_shape": "Round",
+      "gender_data": {
+        "male": {
+          "styles": ["Quiff", "Faux Hawk", "High Fade", "Spiky", "Side Part"],
+          "qa_examples": [
+            {
+              "q": "Muka saya bulat, potong rambut gimana biar kelihatan tirus?",
+              "a": "Gunakan gaya Quiff atau Faux Hawk. Kuncinya adalah volume di bagian atas untuk memberikan ilusi wajah yang lebih panjang."
+            },
+            {
+              "q": "Pake kemeja apa yang cocok buat wajah bulat?",
+              "a": "Gunakan kemeja dengan kerah kaku atau kaos V-neck untuk memberikan garis vertikal di leher."
+            },
+            {
+              "q": "Kacamata buat wajah bulat apa?",
+              "a": "Pilih kacamata bingkai Kotak (Rectangular). Sudut tajam kacamata akan menyeimbangkan pipi yang penuh."
+            }
+          ]
+        },
+        "female": {
+          "styles": ["Long Layers", "Side-swept Bangs", "High Ponytail", "Asymmetrical Bob"],
+          "qa_examples": [
+            {
+              "q": "Wajah saya bulat, gaya rambut apa yang bikin kelihatan lebih tirus?",
+              "a": "Long layers atau poni samping (side-swept bangs) sangat ampuh memberikan kesan wajah lebih ramping."
+            },
+            {
+              "q": "Boleh nggak saya pake poni depan lurus?",
+              "a": "Sebaiknya hindari poni depan lurus (flat bangs) karena akan membuat wajahmu terlihat semakin pendek dan bulat."
+            },
+            {
+              "q": "Aksesoris apa yang cocok?",
+              "a": "Kacamata Wayfarer dengan sudut tegas akan membuat fitur wajahmu terlihat lebih terdefinisi."
+            }
+          ]
+        }
+      },
+      "hijab_lifestyle": {
+        "hijab_style": "Gunakan hijab segiempat dengan puncak tegak (anti-letoy) di dahi. Tarik hijab sedikit ke depan di bagian pipi untuk efek tirus.",
+        "accessories": "Gunakan bros kecil asimetris di satu sisi. Hindari bando/aksesoris yang melingkar di atas kepala.",
+        "eyewear": "Wajib kacamata bingkai Kotak (Rectangular) atau Wayfarer tajam untuk memecah kebulatan wajah.",
+        "outfit_match": "Outerwear terbuka (Cardigan/Blazer) dan kerah V-neck untuk menciptakan ilusi leher jenjang.",
+        "qa_examples": [
+          {
+            "q": "Cara pake hijab biar muka bulat kelihatan tirus gimana?",
+            "a": "Pastikan bagian atas hijab tegak (tidak menempel di dahi) dan majukan sedikit lipatan samping hijab untuk menutupi sebagian pipimu."
+          },
+          {
+            "q": "Kacamata hijab buat muka bulat bagusnya gimana?",
+            "a": "Pilih yang bentuknya kotak tegas ya, supaya pipimu nggak kelihatan makin bulat."
+          }
+        ]
+      },
+      "knowledge_base": "Wajah bulat memiliki lebar dan panjang yang sama. Fokus styling adalah menambah 'ketinggian' di atas dan sudut tajam melalui aksesoris untuk menyeimbangkan pipi penuh."
+    },
+    {
+      "face_shape": "Square",
+      "gender_data": {
+        "male": {
+          "styles": ["Buzz Cut", "Crew Cut", "Textured Crop", "Side Part"],
+          "qa_examples": [
+            {
+              "q": "Wajah saya kotak dan rahang lebar, bagusnya gimana?",
+              "a": "Buzz cut akan menonjolkan rahang maskulinmu. Jika ingin lebih lembut, gunakan Textured Crop dengan lapisan di atas."
+            },
+            {
+              "q": "Kacamata apa yang bagus buat rahang tegas?",
+              "a": "Kacamata bingkai Bulat (Round) atau Oval akan menyeimbangkan sudut rahangmu yang tajam."
+            },
+            {
+              "q": "Baju kerah apa yang pas?",
+              "a": "Kerah bulat (Crew neck) akan membantu melembutkan kesan kaku pada rahang."
+            }
+          ]
+        },
+        "female": {
+          "styles": ["Soft Layers", "Long Waves with Side Part", "Chin-length Bob", "Wispy Bangs"],
+          "qa_examples": [
+            {
+              "q": "Rahang saya kotak banget, gaya rambut apa yang bikin lembut?",
+              "a": "Soft layers atau rambut panjang bergelombang akan memberikan kesan feminin dan melembutkan garis rahangmu."
+            },
+            {
+              "q": "Kacamata buat cewek wajah kotak apa?",
+              "a": "Pilih bingkai kacamata yang melengkung atau bulat. Hindari kacamata yang bentuknya kotak juga."
+            },
+            {
+              "q": "Boleh potong bob?",
+              "a": "Boleh, tapi pilih Asymmetrical Bob atau bob yang panjangnya di bawah rahang untuk menyamarkan sudut wajah."
+            }
+          ]
+        }
+      },
+      "hijab_lifestyle": {
+        "hijab_style": "Pilih gaya pashmina longgar (loose) yang melengkung alami di area rahang. Hindari lipatan tajam di samping wajah.",
+        "accessories": "Bros dagu model bulat atau ring hijab yang simpel. Anting hoop besar di luar hijab bisa membantu melembutkan sudut wajah.",
+        "eyewear": "Pilih kacamata model Round (Bulat) atau Oval untuk menyeimbangkan rahang kotak Anda.",
+        "outfit_match": "Atasan dengan potongan leher Scoop atau Crew neck untuk menetralkan fitur wajah yang tajam.",
+        "qa_examples": [
+          {
+            "q": "Hijab buat rahang kotak biar kelihatan kalem gimana?",
+            "a": "Pakai gaya loose pashmina dan buat lengkungan bulat di samping rahang. Jangan ditekuk kaku di bagian pipi ya."
+          },
+          {
+            "q": "Aksesoris hijab buat muka kotak apa?",
+            "a": "Bros dengan desain melengkung atau floral akan memberikan kesan lebih feminin pada rahangmu yang kuat."
+          }
+        ]
+      },
+      "knowledge_base": "Wajah kotak memiliki dahi dan rahang yang lebar sejajar. Tujuannya adalah melembutkan sudut wajah yang tajam dengan elemen visual melengkung atau bulat."
+    }
+  ],
+  {
+    "face_shape_data": [
+      {
+        "face_shape": "Oval",
+        "gender_data": {
+          "male": { "styles": ["Pompadour", "Undercut"] },
+          "female": { "styles": ["Blunt Bob", "Long Waves"] }
+        },
+        "hijab_lifestyle": {
+          "hijab_style": "Clean Look",
+          "accessories": "Bros kecil"
+        },
+        "knowledge_base": "Wajah oval sangat simetris dan cocok dengan hampir semua gaya."
+      },
+      {
+        "face_shape": "Round",
+        "gender_data": {
+          "male": { "styles": ["Quiff", "Faux Hawk"] },
+          "female": { "styles": ["Long Layers", "High Ponytail"] }
+        },
+        "hijab_lifestyle": {
+          "hijab_style": "Puncak Tegak",
+          "accessories": "Bros asimetris"
+        },
+        "knowledge_base": "Tujuannya adalah menciptakan ilusi wajah lebih panjang dan tirus."
+      },
+      {
+        "face_shape": "Square",
+        "gender_data": {
+          "male": { "styles": ["Buzz Cut", "Textured Layers"] },
+          "female": { "styles": ["Soft Layers", "Waves"] }
+        },
+        "hijab_lifestyle": {
+          "hijab_style": "Loose Pashmina",
+          "accessories": "Bros bulat"
+        },
+        "knowledge_base": "Fokus pada melembutkan garis rahang yang kuat dan tegas."
+      }
+    ],
+    "general_tips": {
+      "masalah_rambut": {
+        "rontok": "Gunakan hair tonic, hindari mengikat rambut terlalu kencang, dan pastikan asupan protein cukup.",
+        "ketombe": "Gunakan shampo dengan kandungan ketoconazole atau zinc pyrithione, jangan biarkan kulit kepala lembap.",
+        "kering": "Gunakan conditioner setelah keramas dan vitamin rambut (hair oil) secara rutin."
+      },
+      "produk_rekomendasi": "Pria disarankan menggunakan Matte Clay untuk tampilan natural. Wanita disarankan menggunakan heat protectant sebelum mencatok.",
+      "tren_2025": "Gaya rambut Comma Hair dan Wolf Cut masih sangat populer tahun ini."
+    }
+  }
+]
